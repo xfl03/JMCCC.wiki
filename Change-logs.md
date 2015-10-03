@@ -1,0 +1,47 @@
+##### 2.2
+* Fix console encoding bug on windows
+* Encrypt report
+* Turn off CGC by default
+* Implements Serializable
+
+##### 2.1.3
+* Fix line splitting on windows
+
+##### 2.1.2
+* Fix problems with osx
+
+##### 2.1.1
+* Add toString(), hashCode(), equals() overrides
+* Add null checks
+* Fix using relative path in the constructor of `MinecraftDirectory` causes classpath error
+* Fix compatible problems with java 7
+
+##### 2.1
+* Split Yggdrasil auth into repo `jyal` and `jmccc-jyal-authenticator`
+* Use org.json
+* Code refactor
+* Bugs fix
+
+##### 2.0
+* Code refactor
+
+##### 1.4
+* Readd `IGameListener`
+* Complete Linux/Osx Support
+* Bugs fixing.
+
+##### 1.3
+* Bugs fixing.
+* `Jmccc.VERSION` -> `Reporter.version`
+
+##### 1.2
+* Bugs fixing.
+
+##### 1.1
+* Bugs fixing.
+* Added method `VersionsHandler.getVersionById(String id)`.
+
+##### 1.0.6
+* Removed Lombok dependency.
+* Bugs fixing.
+* `IGameListener` is still WIP.
