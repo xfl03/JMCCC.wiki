@@ -1,3 +1,11 @@
+##### 2.3
+* Code refactor
+* Remove reporter
+* Fix unable to launch an already running minecraft version
+    * Unpack natives only when the files are not the same
+* Fix getVersions() throws NullPointerException if `versions` dir not exists
+* Fix still add width and height args when fullscreen is on
+
 ##### 2.2
 * Fix console encoding bug on windows
 * Encrypt report
