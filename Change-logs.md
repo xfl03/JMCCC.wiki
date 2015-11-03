@@ -1,4 +1,7 @@
 ##### 2.3
+* Remove report encrypt certificate
+
+##### 2.3
 * Code refactor
 * Remove reporter
 * Fix unable to launch an already running minecraft version
