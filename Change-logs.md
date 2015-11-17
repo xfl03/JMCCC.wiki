@@ -1,4 +1,10 @@
-##### 2.3
+##### 2.3.2
+* Add asset index resolving
+* Support changing game directory
+* Remove UncompressException
+* Fix #8, #9
+
+##### 2.3.1
 * Remove report encrypt certificate
 
 ##### 2.3
