@@ -1,3 +1,6 @@
+##### 2.3.3
+* Fix asset problems with liteloader
+
 ##### 2.3.2
 * Add asset index resolving
 * Support changing game directory
