@@ -1,3 +1,6 @@
+##### 2.3.4
+* Fix '--port' argument wasn't added
+
 ##### 2.3.3
 * Fix asset problems with liteloader
 
