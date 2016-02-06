@@ -1,3 +1,7 @@
+##### 2.3.5
+* Fix StreamPump does not work (zhoulifu)
+* Fix unable to launch some forge versions
+
 ##### 2.3.4
 * Fix '--port' argument wasn't added
 
