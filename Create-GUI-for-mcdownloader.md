@@ -5,3 +5,7 @@ jmccc-mcdownloader just provides a callback interface. It doesn't provides any G
 Snapshot:
 
 ![jmccc-mcdownloader gui](http://to2mbn.github.io/jmccc/images/mcdownloader-gui.png)
+
+> For the users who cannot access GitHub Gist:
+> * [DownloadTable.java](https://raw.githubusercontent.com/wiki/to2mbn/JMCCC/Create-GUI-for-mcdownloader/DownloadTable.java)
+> * [DownloaderExample.java](https://raw.githubusercontent.com/wiki/to2mbn/JMCCC/Create-GUI-for-mcdownloader/DownloaderExample.java)
