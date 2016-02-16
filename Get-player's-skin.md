@@ -14,3 +14,5 @@ Sometimes you may want to display the player's skin in the launcher. jmccc-yggdr
     ```
     PlayerTextures textures = profileService.getTextures(profile);
     ```
+
+If you don't have the player's uuid, you can invoke `ProfileService.lookupUUIDByName(String)` to query.
