@@ -2,7 +2,7 @@ jmccc-mcdownloader just provides a callback interface. It doesn't provides any G
 
 [GitHub Gist: yushijinhun/DownloadTable.java](https://gist.github.com/yushijinhun/31199262cf01fa9abae3)
 
-Snapshot:
+Screenshot:
 
 ![jmccc-mcdownloader gui](http://to2mbn.github.io/jmccc/images/mcdownloader-gui.png)
 
