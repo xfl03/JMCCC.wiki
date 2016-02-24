@@ -13,9 +13,9 @@ import javax.swing.event.TableModelEvent;
 import javax.swing.event.TableModelListener;
 import javax.swing.table.TableModel;
 import org.to2mbn.jmccc.mcdownloader.download.DownloadCallback;
+import org.to2mbn.jmccc.mcdownloader.download.DownloadCallbackGroup;
 import org.to2mbn.jmccc.mcdownloader.download.DownloadTask;
 import org.to2mbn.jmccc.mcdownloader.download.combine.CombinedDownloadCallback;
-import org.to2mbn.jmccc.mcdownloader.download.concurrent.AsyncCallback;
 
 public class DownloadTable extends JTable {
 
@@ -40,7 +40,7 @@ public class DownloadTable extends JTable {
 
 	private TableModel model;
 
-	private boolean removeDownloadAfterDone;
+	private boolean removeDownloadAfterDone = true;
 
 	private AtomicLong downloadedCount = new AtomicLong();
 	private AtomicInteger tasksCount = new AtomicInteger();
@@ -65,7 +65,7 @@ public class DownloadTable extends JTable {
 		return display(null);
 	}
 
-	public <T> CombinedDownloadCallback<T> display(AsyncCallback<T> callback) {
+	public <T> CombinedDownloadCallback<T> display(CombinedDownloadCallback<T> callback) {
 		return new DownloadListener<T>(callback);
 	}
 
@@ -173,9 +173,9 @@ public class DownloadTable extends JTable {
 
 	private class DownloadListener<T> implements CombinedDownloadCallback<T> {
 
-		private AsyncCallback<T> proxied;
+		private CombinedDownloadCallback<T> proxied;
 
-		public DownloadListener(AsyncCallback<T> proxied) {
+		public DownloadListener(CombinedDownloadCallback<T> proxied) {
 			this.proxied = proxied;
 		}
 
@@ -214,7 +214,7 @@ public class DownloadTable extends JTable {
 				listeners.forEach(l -> l.tableChanged(new TableModelEvent(model, element.index, element.index, TableModelEvent.ALL_COLUMNS, TableModelEvent.INSERT)));
 			});
 
-			return new DownloadCallback<R>() {
+			DownloadCallback<R> monitor = new DownloadCallback<R>() {
 
 				private AtomicLong lastProgress = new AtomicLong();
 
@@ -273,6 +273,13 @@ public class DownloadTable extends JTable {
 				}
 
 			};
+			DownloadCallback<R> extra = proxied == null ? null : proxied.taskStart(task);
+
+			if (extra == null) {
+				return monitor;
+			} else {
+				return DownloadCallbackGroup.group(monitor, extra);
+			}
 		}
 	}
 

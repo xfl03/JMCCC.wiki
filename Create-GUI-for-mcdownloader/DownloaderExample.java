@@ -4,7 +4,7 @@ import javax.swing.JFrame;
 import javax.swing.JScrollPane;
 import org.to2mbn.jmccc.mcdownloader.MinecraftDownloader;
 import org.to2mbn.jmccc.mcdownloader.MinecraftDownloaderBuilder;
-import org.to2mbn.jmccc.mcdownloader.download.concurrent.AsyncCallback;
+import org.to2mbn.jmccc.mcdownloader.download.combine.AbstractCombinedDownloadCallback;
 import org.to2mbn.jmccc.option.MinecraftDirectory;
 import org.to2mbn.jmccc.version.Version;
 
@@ -20,7 +20,7 @@ public class DownloaderExample {
 
 		MinecraftDirectory mcdir = new MinecraftDirectory("/home/yushijinhun/.minecraft");
 		MinecraftDownloader downloader = MinecraftDownloaderBuilder.create().setMaxConnections(8000).setMaxConnectionsPerRouter(2000).build();
-		downloader.downloadIncrementally(mcdir, "16w06a", downloadTable.display(new AsyncCallback<Version>() {
+		downloader.downloadIncrementally(mcdir, "16w06a", downloadTable.display(new AbstractCombinedDownloadCallback<Version>() {
 
 			@Override
 			public void failed(Throwable e) {
