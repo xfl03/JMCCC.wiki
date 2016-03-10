@@ -1,4 +1,4 @@
-package org.to2mbn.jmccc.mcdownloader.gui;
+package org.to2mbn.jmccc.mcdownloader.wiki.gui;
 
 import javax.swing.JFrame;
 import javax.swing.JScrollPane;

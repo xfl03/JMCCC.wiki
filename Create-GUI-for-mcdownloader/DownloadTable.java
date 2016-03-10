@@ -1,4 +1,4 @@
-package org.to2mbn.jmccc.mcdownloader.gui;
+package org.to2mbn.jmccc.mcdownloader.wiki.gui;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
@@ -13,7 +13,7 @@ import javax.swing.event.TableModelEvent;
 import javax.swing.event.TableModelListener;
 import javax.swing.table.TableModel;
 import org.to2mbn.jmccc.mcdownloader.download.DownloadCallback;
-import org.to2mbn.jmccc.mcdownloader.download.DownloadCallbackGroup;
+import org.to2mbn.jmccc.mcdownloader.download.DownloadCallbacks;
 import org.to2mbn.jmccc.mcdownloader.download.DownloadTask;
 import org.to2mbn.jmccc.mcdownloader.download.combine.CombinedDownloadCallback;
 
@@ -278,7 +278,7 @@ public class DownloadTable extends JTable {
 			if (extra == null) {
 				return monitor;
 			} else {
-				return DownloadCallbackGroup.group(monitor, extra);
+				return DownloadCallbacks.group(monitor, extra);
 			}
 		}
 	}
