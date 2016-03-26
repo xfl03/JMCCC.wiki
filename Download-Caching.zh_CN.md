@@ -10,8 +10,8 @@ jmccc-mcdownloader使用ehcache作为缓存框架。如果您想要启用缓存�
 </dependency>
 ```
 
-## 缓冲选项
-`MinecraftDownloaderBuilder`提供了下列方法来对缓冲进行配置：
+## 缓存选项
+`MinecraftDownloaderBuilder`提供了下列方法来对缓存进行配置：
 
 |方法|备注|
 |---|---|
