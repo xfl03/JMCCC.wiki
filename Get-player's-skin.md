@@ -2,7 +2,7 @@ Sometimes you may want to display the player's skin in the launcher. jmccc-yggdr
 
 1. Creates a `ProfileService`
     ```java
-    ProfileService profileService = new YggdrasilProfileService();
+    ProfileService profileService = YggdrasilServiceBuilder.defaultProfileService();
     ```
 
 2. Fetches the player's profile by uuid
