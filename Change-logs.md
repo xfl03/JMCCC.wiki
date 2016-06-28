@@ -1,3 +1,6 @@
+> This page is not up to date.
+> The author is too lazy to update change logs.
+
 ##### 2.3.5
 * Fix StreamPump does not work (zhoulifu)
 * Fix unable to launch some forge versions
