@@ -1,3 +1,5 @@
+> This page is not up to date.
+
 jmccc-mcdownloader just provides a callback interface. It doesn't provides any GUI feature. But normally, a launcher should have a GUI to display some information about the download. Here are some example code that creates a GUI to display the progress of the download.
 
 > Files:
