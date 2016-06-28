@@ -1,3 +1,5 @@
+> This page is not up to date.
+
 jmccc-mcdownloader有时候会重复下载同一文件多次，这就带来了不必要的网络I/O和等待时间。您可以提供启用缓存来阻止不必要的下载操作。
 
 ## 配置依赖
