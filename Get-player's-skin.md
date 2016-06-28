@@ -1,3 +1,5 @@
+> This page is not up to date.
+
 Sometimes you may want to display the player's skin in the launcher. jmccc-yggdrasil-authenticator can do this.
 
 1. Creates a `ProfileService`
